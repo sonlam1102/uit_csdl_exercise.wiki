@@ -16,23 +16,14 @@ Tân từ: Khi mua hàng, mỗi khách hàng sẽ nhận một hóa đơn tính 
 Tân từ: Diễn giải chi tiết trong mỗi hóa đơn gồm có những sản phẩm gì với số lượng là bao nhiêu.
 (sơ đồ thể hiện mối quan hệ giữa các bảng)    
 
-NV01
-Nguyen Nhu Nhut
-0927345678
-13/4/2006
-NV02
-Le Thi Phi Yen
-0987567390
-21/4/2006
-NV03
-Nguyen Van B
-0997047382
-27/4/2006
-NV04
-Ngo Thanh Tuan
-0913758498
-24/6/2006
-NV05
-Nguyen Thi Truc Thanh
-0918590387
-20/7/2006
+# I. Ngôn ngữ định nghĩa dữ liệu (Data Definition Language):  
+1. Tạo các quan hệ và khai báo các khóa chính, khóa ngoại của quan hệ.   
+2. Thêm vào thuộc tính GHICHU có kiểu dữ liệu varchar(20) cho quan hệ SANPHAM.   
+3. Thêm vào thuộc tính LOAIKH có kiểu dữ liệu là tinyint cho quan hệ KHACHHANG.   
+4. Sửa kiểu dữ liệu của thuộc tính GHICHU trong quan hệ SANPHAM thành varchar(100).   
+5. Xóa thuộc tính GHICHU trong quan hệ SANPHAM.   
+6. Làm thế nào để thuộc tính LOAIKH trong quan hệ KHACHHANG có thể lưu các giá trị là: “Vang lai”, “Thuong xuyen”, “Vip”, …   
+7. Đơn vị tính của sản phẩm chỉ có thể là (“cay”,”hop”,”cai”,”quyen”,”chuc”)   
+8. Giá bán của sản phẩm từ 500 đồng trở lên.   
+9. Mỗi lần mua hàng, khách hàng phải mua ít nhất 1 sản phẩm.   
+10. Ngày khách hàng đăng ký là khách hàng thành viên phải lớn hơn ngày sinh của người đó.   
