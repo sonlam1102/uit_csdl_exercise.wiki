@@ -16,12 +16,6 @@ Tân từ: Khi mua hàng, mỗi khách hàng sẽ nhận một hóa đơn tính 
 Tân từ: Diễn giải chi tiết trong mỗi hóa đơn gồm có những sản phẩm gì với số lượng là bao nhiêu.
 (sơ đồ thể hiện mối quan hệ giữa các bảng)    
 
-
-NHANVIEN
-MANV
-HOTEN
-DTHOAI
-NGVL
 NV01
 Nguyen Nhu Nhut
 0927345678
@@ -42,4 +36,3 @@ NV05
 Nguyen Thi Truc Thanh
 0918590387
 20/7/2006
-
