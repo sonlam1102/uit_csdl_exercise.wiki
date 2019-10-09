@@ -15,3 +15,31 @@ Tân từ: Khi mua hàng, mỗi khách hàng sẽ nhận một hóa đơn tính 
 **CTHD**(_SOHD_,MASP,SL)    
 Tân từ: Diễn giải chi tiết trong mỗi hóa đơn gồm có những sản phẩm gì với số lượng là bao nhiêu.
 (sơ đồ thể hiện mối quan hệ giữa các bảng)    
+
+
+NHANVIEN
+MANV
+HOTEN
+DTHOAI
+NGVL
+NV01
+Nguyen Nhu Nhut
+0927345678
+13/4/2006
+NV02
+Le Thi Phi Yen
+0987567390
+21/4/2006
+NV03
+Nguyen Van B
+0997047382
+27/4/2006
+NV04
+Ngo Thanh Tuan
+0913758498
+24/6/2006
+NV05
+Nguyen Thi Truc Thanh
+0918590387
+20/7/2006
+
